@@ -10,6 +10,7 @@ function App() {
     <>
       <h1>Hello World!</h1>
       <p>This is my first react.js apps(dropdown)</p>
+      <p>This is my first react.js apps(button)</p>
     </>
   );
 }
