@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <h1>Hello World!</h1>
-      <p>This is my first react.js apps</p>
+      <p>This is my first react.js apps(dropdown)</p>
     </>
   );
 }
